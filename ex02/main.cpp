@@ -4,6 +4,7 @@
 struct Enemy { int hp = 100; };
 
 int fight(bool flee){
+    // unique ptr is used a single ownership is sufficient within the scope
     std::unique_ptr<Enemy> smartEnemy = std::make_unique<Enemy>();
 
     if (flee) {
