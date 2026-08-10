@@ -17,4 +17,4 @@ int main(){
     std::cout << fight(false) << ' ' << fight(true) << '\n';
 }
 
-// Type "valgrind --leak-check=full ./main" to use the leak check detector
+// Type "valgrind --leak-check=full ./program" to use the leak check detector
